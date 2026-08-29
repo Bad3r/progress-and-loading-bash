@@ -13,7 +13,7 @@ This repository contains a simple Bash script to display progress bars and loadi
 - Clone the repository:
 
   ```bash
-  git clone https://github.com/yourusername/progress-and-loading-bash.git
+  git clone https://github.com/Bad3r/progress-and-loading-bash.git
   ```
 
 - Navigate to the repository folder:
